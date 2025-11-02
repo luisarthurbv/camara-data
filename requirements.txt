@@ -1,0 +1,24 @@
+# Core Jupyter dependencies
+jupyter>=1.0.0
+notebook>=7.0.0
+jupyterlab>=4.0.0
+
+# Data science essentials
+numpy>=1.24.0
+pandas>=2.0.0
+matplotlib>=3.7.0
+seaborn>=0.12.0
+
+# Additional useful libraries
+ipywidgets>=8.0.0  # Interactive widgets
+nbconvert>=7.0.0   # Convert notebooks to other formats
+nbformat>=5.9.0    # Notebook format support
+
+# Code quality
+black[jupyter]>=23.0.0  # Code formatter
+isort>=5.12.0           # Import sorter
+flake8>=6.0.0           # Linter
+
+# Optional but recommended
+plotly>=5.14.0          # Interactive plots
+scikit-learn>=1.3.0     # Machine learning
